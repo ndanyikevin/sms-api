@@ -1,0 +1,44 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "verbatimModuleSyntax": true,
+    "skipLibCheck": true,
+    "types": [
+      "node"
+    ],
+    "jsx": "react-jsx",
+    "jsxImportSource": "hono/jsx",
+    "outDir": "./dist"
+  },
+  "exclude": ["node_modules"]
+}
+
+
+
+
+// {
+//   "compilerOptions": {
+//     "target": "ESNext",
+//     "module": "NodeNext",
+//     "moduleResolution": "NodeNext",
+//     "lib": ["ESNext"],
+//     "strict": true,
+//     "verbatimModuleSyntax": true,
+//     "isolatedModules": true,
+//     "skipLibCheck": true,
+//     "noEmit": true, // Often true if using Vite/Bun/Esbuild to transpiling
+//     "outDir": "./dist",
+//     "types": ["node"],
+//     "jsx": "react-jsx",
+//     "jsxImportSource": "hono/jsx",
+//     "baseUrl": ".",
+//     "paths": {
+//       "@/*": ["./src/*"]
+//     }
+//   },
+//   "include": ["src/**/*"],
+//   "exclude": ["node_modules", "dist"]
+// }
